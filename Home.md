@@ -11,7 +11,7 @@ Things that could be better:
 - Amount of links on map of campus
 - More floor plans for each building
 - Reviews + Comments on bathroom
-- Five star rating system
+- thumbs up/down rating system
 
 Areas to improve in:
 - Info cards need special features
